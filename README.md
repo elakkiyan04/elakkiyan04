@@ -74,6 +74,7 @@
 📧 Email: elakkiyan104@gmail.com  
 🔗 LinkedIn: https://www.linkedin.com/in/elakkiyan04  
 🔗 GitHub: https://github.com/elakkiyan04  
+🔗 Portfolio: https://elakkiyan.vercel.app
 
 ---
 
